@@ -1,0 +1,32 @@
+[project]
+name = "catholic-bible-mcp-server"
+version = "0.1.0"
+description = "A MCP Server for interacting with the Catholic Bible."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastmcp>=2.13.1",
+    "httpx>=0.28.1",
+    "starlette>=0.50.0",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14.5",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+select = [
+    "E",  # pycodestyle errors
+    "W",  # pycodestyle warnings
+    "F",  # pyflakes
+    "I",  # isort
+    "B",  # flake8-bugbear
+    "C4", # flake8-comprehensions
+    "UP", # pyupgrade
+]
